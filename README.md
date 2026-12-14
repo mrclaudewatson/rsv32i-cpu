@@ -120,24 +120,6 @@ Additional instruction sequences and corner-case tests are under development.
 - GTKWave / Surfer
 - macOS
 
-## Getting Started
-
-### Prerequisites
-
-- Verilator
-- Make
-- C++ compiler
-- Waveform viewer (optional)
-
-### Clone Repository
-
-```bash
-git clone https://github.com/mrclaudewatson/rv32i-cpu.git
-cd rv32i-cpu
-```
-
-Build and simulation targets are defined in the repository's Makefile.
-
 ## Author
 
 Claude Watson
